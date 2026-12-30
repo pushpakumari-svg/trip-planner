@@ -1,6 +1,5 @@
 
 import { body } from "express-validator";
-import { isDate } from "node:util/types";
 
 export const createTripValidator = [
      body('title')
